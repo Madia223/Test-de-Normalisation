@@ -1,0 +1,22 @@
+	
+--------------------------------------------------------------------------------------------------------------
+	Pour ce projet de normalisation de texte, nous avons besoin :
+--------------------------------------------------------------------------------------------------------------
+		
+		
+		Bibliothèque : pynini==2.2.0
+
+pynini : C’est la bibliothèque principale utilisée pour créer et manipuler les FST (Finite State Transducers).
+
+La version 2.2.0 correspond à la version stable récente compatible avec Python 3.9+.
+
+
+
+--------------------------------------------------------------------------------------------------------------
+		
+		Bibliothèque : re
+
+L’importation de re est nécessaire pour utiliser les expressions régulières dans Python, ce qui permet de détecter les nombres dans une phrase
+
+Il n’y a pas de version spécifique de re à installer, il est inclus avec Python
+----------------------------------------------------------------------------------------------------------------------------------------------
